@@ -1,9 +1,9 @@
 # Hey, I'm G Yuvaraj 👋
 
-### Computer Science Engineer | Full-Stack Developer | Python Developer | AI Enthusiast
+### Computer Science Engineer | Software Developer | Python Developer | AI Enthusiast
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=650&lines=Computer+Science+Engineer;Python+Full+Stack+Developer;Full-Stack+Web+Developer;AI+%26+Technology+Enthusiast;Always+Learning+Something+New+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=650&lines=Computer+Science+Engineer;Python+Developer;Software+Developer;AI+%26+Technology+Enthusiast;Always+Learning+Something+New+%F0%9F%9A%80" />
 </p>
 
 <p align="center">
