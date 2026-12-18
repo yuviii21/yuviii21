@@ -1,105 +1,171 @@
-<div align="center">
+# Hey, I'm G Yuvaraj 👋
 
-# THE PORTFOLIO CONSOLE
+### Computer Science Engineer | Software Developer | Python Developer | AI Enthusiast
 
-### A tactile, retro-futuristic portfolio for G. Yuvaraj
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=650&lines=Computer+Science+Engineer;Python+Developer;Software+Developer;AI+%26+Technology+Enthusiast;Always+Learning+Something+New+%F0%9F%9A%80" />
+</p>
 
-[![Live demo](https://img.shields.io/badge/Launch_Live_Demo-EC6426?style=for-the-badge&logo=vercel&logoColor=white)](https://port-smoky-delta.vercel.app/)
-[![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css&logoColor=1572B6)](https://developer.mozilla.org/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/docs/Web/JavaScript)
-
-<br />
-
-<img src="assets/device-reference.png" alt="The Portfolio Console interface" width="760" />
-
-<br />
-
-**A portfolio that feels less like a page and more like a device.**<br />
-Press a key. Watch the terminal respond. Explore the work.
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=yuviii21&label=Profile%20Views&style=for-the-badge" />
+</p>
 
 ---
 
-```text
-┌─────────────────────────────────────────────────────────────────┐
-│  YUVARAJ / SOFTWARE PORTFOLIO                         ● READY    │
-│                                                                 │
-│  > Generative AI · Backend Engineering · Full-Stack Development │
-└─────────────────────────────────────────────────────────────────┘
+## 👨‍💻 About Me
+
+```python
+yuvaraj = {
+    "role": "Computer Science Engineer",
+    "focus": ["Full-Stack Development", "Backend Development", "AI"],
+    "languages": ["Python", "C", "JavaScript", "SQL"],
+    "interests": ["Web Development", "APIs", "Databases", "Cloud"],
+    "goal": "Build useful technology and grow as a software engineer",
+    "motto": "Learn. Build. Improve. Repeat."
+}
 ```
 
-## What makes it different?
-
-| `01` | `02` | `03` |
-| :--- | :--- | :--- |
-| **Mechanical interface** | **Live terminal feedback** | **Keyboard-first exploration** |
-| Layered, tactile keycaps turn navigation into an experience. | Key hover and focus states type contextual prompts into the console display. | Click or tab through the console to open Projects, Experience, Skills, and more. |
-
-<details>
-<summary><strong>⌨️ Console controls</strong></summary>
-
-<br />
-
-| Key | Destination |
-| :-- | :---------- |
-| `P` / `F` / `✦` | Selected projects |
-| `O` | About or Education |
-| `R` / `L` | Experience |
-| `T` / `I` | Technical skills |
-| `O` / `↵ LET'S TALK` | Contact |
-
-</details>
-
-<details>
-<summary><strong>✨ Built-in details</strong></summary>
-
-<br />
-
-- Responsive layout for desktop and mobile screens.
-- Accessible semantic navigation, dialog focus handling, and a skip link.
-- Reduced-motion support for the terminal and keycap animations.
-- Persistent display-name personalisation using local storage.
-- Project, education, experience, skills, and contact content rendered through a single JavaScript data model.
-
-</details>
-
-## Featured work
-
-| Project | Focus |
-| :------ | :---- |
-| **Gesture Voice Board** | Touchless drawing and voice interaction using MediaPipe Hands, Canvas API, and Web Speech API. |
-| **Resume Genie** | Private AI resume analysis and career toolkit built with Streamlit, LangChain, Ollama, and Llama 3.2. |
-| **Claim Tracker** | RAG-powered health insurance claim verification with structured verdicts and explanations. |
-| **Chat Scholar** | Academic PDF Q&A and rubric-based essay evaluation grounded in retrieved document context. |
-
-## Stack
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vercel" alt="HTML, CSS, JavaScript, Git, GitHub, and Vercel" />
-</div>
-
-## Run locally
-
-This is a dependency-free static site. Clone it and open `index.html`, or serve it locally:
-
-```bash
-git clone https://github.com/yuviii21/port.git
-cd port
-python -m http.server 4173
-```
-
-Then visit [http://localhost:4173](http://localhost:4173).
+🎓 B.E. in **Computer Science & Engineering**
+🏫 Sai Vidya Institute of Technology, Bengaluru
+💼 Former **Python Full Stack Intern @ KodNest Technologies**
+💡 Interested in **Full-Stack Development, Backend Engineering & AI**
+🌱 Continuously learning and improving my software development skills
 
 ---
 
-<div align="center">
+# 🛠️ Tech Stack
 
-### Built by [G. Yuvaraj](https://github.com/yuviii21)
+### 💻 Programming Languages
 
-[LinkedIn](https://www.linkedin.com/in/g-yuvaraj-42b1b634a) · [GitHub](https://github.com/yuviii21) · [Email](mailto:yuvrazz21@gmail.com)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,js" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
 
-`DESIGNED TO BE EXPLORED.`
+### 🎨 Frontend
 
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react" />
+</p>
+
+### ⚙️ Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,nodejs,express" />
+</p>
+
+### 🗄️ Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
+</p>
+
+### 🔧 Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" />
+</p>
+
+### ☁️ Cloud & Deployment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,vercel" />
+</p>
+
+---
+
+# 💼 Experience
+
+### 🏢 Python Full Stack Intern
+
+**KodNest Technologies Pvt. Ltd. — Bengaluru, Karnataka**
+
+`January 2026 – May 2026`
+
+* Developed and tested REST API endpoints using Python.
+* Worked with MySQL and MongoDB for database design and data management.
+* Built frontend interfaces using HTML5, CSS3, and JavaScript.
+* Connected frontend applications with backend services and APIs.
+* Used Git for version control and collaborative development.
+* Participated in structured development workflows and code reviews.
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+
+  <img
+    src="https://img.shields.io/github/followers/yuviii21?style=for-the-badge&logo=github&label=Followers"
+    alt="Followers"
+  />
+
+  <img
+    src="https://img.shields.io/github/stars/yuviii21?affiliations=OWNER&style=for-the-badge&logo=github&label=Total%20Stars"
+    alt="Stars"
+  />
+
+  <img
+    src="https://komarev.com/ghpvc/?username=yuviii21&label=Profile%20Views&style=for-the-badge"
+    alt="Profile Views"
+  />
+
+</p>
+# 🔥 GitHub Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=yuviii21&theme=github-dark-blue&hide_border=true"
+    alt="Yuvaraj's GitHub Streak"
+  />
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=yuviii21&theme=github-compact&hide_border=true"
+    alt="Yuvaraj's Contribution Graph"
+  />
+</p>
+
+---
+
+# 🏆 Certifications
+
+* 🐍 **Python Full Stack Development** — QSpiders, Bengaluru
+* ⚛️ **Web Development in React.js** — Coursera Project Network
+* 🤖 **Artificial Intelligence Fundamentals** — IBM SkillsBuild
+* 🟨 **Introduction to JavaScript** — Coursera Project Network
+
+---
+
+# 🤝 Connect With Me
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/g-yuvaraj-42b1b634a">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:yuvrazz21@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/yuviii21">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</p>
+
+---
+
+<p align="center">
+  <b>💻 Code • Build • Learn • Repeat 🚀</b>
+</p>
+
+<p align="center">
+  <i>Thanks for visiting my profile! Feel free to explore my repositories and connect with me.</i>
+</p>
